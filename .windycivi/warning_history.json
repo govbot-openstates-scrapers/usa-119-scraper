@@ -284,5 +284,13 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-19": {
+    "warning_count": 0,
+    "error_count": 3,
+    "skipped_count": 0,
+    "sample_warnings": [],
+    "failure_type": "S4_SITE_STRUCTURE",
+    "error_summary": "    report = do_update(args, other, juris) "
   }
 }
